@@ -1,0 +1,13 @@
+{
+  "name": "butterfly-app",
+  "version": "1.0.0",
+  "description": "Butterfly Miraculous Healing App",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "multer": "^1.4.5"
+  }
+}
